@@ -1,0 +1,8 @@
+a = 15
+b = 10
+print(a > b)
+print(a == b)
+print(a != b)
+print(a > 5 and b < 20)
+print(a > 20 or b < 20)
+print(not(a > b))
