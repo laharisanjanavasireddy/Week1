@@ -1,0 +1,13 @@
+# Tuple - cannot change
+t = (10, 20, 30)
+print(t[1])
+
+# Set - no duplicates
+s = {1, 2, 2, 3}
+print(s)
+
+# Dictionary - key value
+student = {"name": "Rahul", "roll": 101, "branch": "CSE"}
+print(student["name"])
+student["marks"] = 85
+print(student)
