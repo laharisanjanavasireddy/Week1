@@ -1,0 +1,7 @@
+expr = input("Enter expression like 10+5*2: ")
+result = eval(expr)
+print("Result:", result)
+
+#eval
+x = 10
+print(eval("x + 5"))
